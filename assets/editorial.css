@@ -122,3 +122,12 @@ html{scroll-padding-top:24px}body{background:#fff}a,button,summary{touch-action:
 .moving-image .vertical-reels video{aspect-ratio:9/16;background:#111}
 @media(min-width:641px) and (max-width:1100px){.moving-image .vertical-reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.moving-image .film-features,.moving-image .vertical-reels,.moving-image .film-library{padding:0 18px;grid-template-columns:minmax(0,1fr);gap:28px}.moving-image .film-section-head{margin:44px 18px 24px;grid-template-columns:24px minmax(0,1fr);gap:8px 14px;padding-top:22px}.film-section-head h3{font-size:24px}.moving-image figcaption strong{font-size:21px}.moving-image figcaption{min-height:74px}.film-section-head p{font-size:12px}}
+
+/* Recent films reuse the existing film grids and keep native controls. */
+.new-projects{scroll-margin-top:100px;padding-bottom:36px}
+.new-projects .moving-image-head{border-bottom:0}
+.new-projects .film-features{margin-bottom:24px}
+.new-projects video{height:auto}
+.new-projects figure{scroll-margin-top:100px}
+.new-projects .film-features video{aspect-ratio:16/9}
+.new-projects .vertical-reels video{aspect-ratio:9/16}
