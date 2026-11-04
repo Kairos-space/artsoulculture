@@ -1,0 +1,24 @@
+/* Legal notice: a reading layout within the existing editorial system. */
+.legal-page{max-width:1360px;margin:0 auto;padding:0 40px 100px}
+.legal-hero{padding:80px 0 56px}
+.legal-hero .eyebrow{font-size:12px;letter-spacing:.1em;margin:0 0 28px}
+.legal-hero h1{font-size:clamp(42px,5vw,72px);font-weight:600;line-height:1.15;letter-spacing:-.045em;margin:0 0 24px}
+.legal-intro{font-size:17px;max-width:650px;margin:0;color:var(--muted)}
+.legal-updated{font-size:12px;color:var(--muted);margin:24px 0 0}
+.legal-section{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,2.5fr);gap:48px;padding:36px 0 42px;border-top:1px solid var(--ink)}
+.legal-section h2{font-size:19px;line-height:1.5;font-weight:500;margin:0}
+.legal-section h2 span{display:block;font-size:12px;line-height:1.5;margin:0 0 14px;color:var(--muted)}
+.legal-section-content{min-width:0}
+.legal-details{margin:0}
+.legal-details>div{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2.4fr);gap:24px;padding:17px 0;border-bottom:1px solid var(--line)}
+.legal-details>div:first-child{padding-top:0}
+.legal-details dt,.legal-details dd{font-size:15px;line-height:1.8;margin:0;overflow-wrap:anywhere}
+.legal-details dt{color:var(--muted);font-weight:400}
+.legal-details a,.legal-prose a,.legal-note a{text-decoration:underline;text-underline-offset:4px}
+.legal-code{font-variant-numeric:tabular-nums;letter-spacing:.025em}
+.legal-translation{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.legal-note{font-size:12px;line-height:1.8;color:var(--muted);margin:20px 0 0;max-width:700px}
+.legal-prose p{font-size:16px;line-height:1.9;margin:0 0 20px;max-width:740px}
+.legal-contact{display:inline-block;padding:10px 0;font-size:16px;overflow-wrap:anywhere}
+@media(max-width:980px){.legal-section{gap:28px;grid-template-columns:180px minmax(0,1fr)}.legal-details>div{grid-template-columns:1fr 1.8fr;gap:18px}}
+@media(max-width:640px){.legal-page{padding:0 18px 56px}.legal-hero{padding:54px 0 38px}.legal-hero h1{font-size:42px}.legal-hero .eyebrow{font-size:10px;margin-bottom:22px}.legal-intro{font-size:15px}.legal-section{grid-template-columns:minmax(0,1fr);gap:28px;padding:26px 0 34px}.legal-section h2{font-size:21px}.legal-section h2 span{display:inline-block;margin:0 12px 0 0;vertical-align:middle}.legal-details>div{grid-template-columns:minmax(0,1fr);gap:4px;padding:14px 0}.legal-details dt{font-size:12px}.legal-details dd{font-size:15px}.legal-prose p{font-size:15px}}
